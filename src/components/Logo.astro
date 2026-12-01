@@ -1,5 +1,11 @@
 ---
-const logoColor = "rgb(61 80 160)";
+import { Image } from "astro:assets";
+import UKGC27Logo from "../images/ukgc27-logo.png";
 ---
 
-<span class="logo"> <a href="/"><h1>UK Gov Camp</h1></a></span>
+<span class="logo">
+  <a href="/">
+    <Image src={UKGC27Logo} alt="" width={56} height={49} layout="fixed" class="logo-image" />
+    <h1>UK Gov Camp</h1>
+  </a>
+</span>
