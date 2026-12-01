@@ -9,6 +9,7 @@ import BirminghamCouncilHouse from "../images/Birmingham_Council_House.jpg";
 import AboutImage from "../images/about-image.jpg";
 import TreesForLifeLogo from "../images/treesforlife.svg";
 import GovCamp26Image from "../images/GovCamp26-060.jpg";
+import UKGC27Logo from "../images/ukgc27-logo.png";
 
 const posts = await getCollection("posts");
 const wordPressPosts = await getCollection("wordpressExport");
@@ -33,6 +34,7 @@ const latestPostUrl =
 
 <BaseLayout title="UK Gov Camp">
     <div class="accent">
+      <Image src={UKGC27Logo} alt="The UKGovCamp 2027 logo: a blue and red fireball with a Manchester worker bee in the middle." width={200} height={176} layout="fixed" class="ukgc27-logo" />
       <h2> UKGovCamp 2027 in Manchester on Saturday 16 January 2027</h2>        
       <p>
         We'll be at the <a href="https://www.manchestercentral.co.uk/">Manchester Central Convention Centre</a> (aka Gmex).

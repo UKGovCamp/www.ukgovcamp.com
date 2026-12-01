@@ -141,6 +141,9 @@ h3 {
 }
 
 .logo a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
   text-decoration: none;
   color: var(--accent-bg-color);
 }
@@ -378,4 +381,43 @@ footer a:hover {
   max-width: 100%;
   height: auto;
   margin: 1rem 0;
+}
+
+.logo h1 {
+  margin: 0;
+}
+
+.logo-image {
+  flex-shrink: 0;
+}
+
+.accent::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.ukgc27-logo {
+  float: right;
+  margin: 0 0 16px 24px;
+  padding: 12px;
+  background-color: rgb(255 255 255);
+  border-radius: 16px;
+}
+
+@media (max-width: 600px) {
+  .logo a {
+    gap: 6px;
+  }
+
+  .logo-image {
+    width: 32px;
+    height: auto;
+  }
+
+  .ukgc27-logo {
+    float: none;
+    display: block;
+    margin: 0 0 16px 0;
+  }
 }
