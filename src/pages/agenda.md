@@ -6,9 +6,9 @@ title: What should I expect from the day?
 <h2 class="page-title" id="what-should-i-expect-from-the-day">What should I expect from the day?</h2>
 
 **Location:**
-[Birmingham City Council House, Victoria Square, Birmingham B1 1BB](https://www.birmingham.gov.uk/directory_record/3599/council_house)
+[Manchester Central Convention Complex, Windmill Street, Manchester M2 3GX](https://www.manchestercentral.co.uk/)
 
-**Date:** Saturday 17th January 2026
+**Date:** Saturday 16 January 2027
 
 **Time**: 10:00 - 16:30
 
@@ -42,10 +42,6 @@ will be provided at the venue, which is open until 18:00.
 
 Please read our [Code of Conduct](/code-of-conduct).
 
-## Floor Map
-
-![Floor Map of Brimingham City Council House, demonstrating the venue layout and accessibility facilities.](../images/ukgc-venue-floor-map.jpg "Floor Map of Brimingham City Council House")
-
 ## Agenda
 
 08:30: Venue open for volunteers
@@ -53,8 +49,7 @@ Please read our [Code of Conduct](/code-of-conduct).
 09:00: Registration open to attendees with drinks and pastries provided by the
 venue
 
-10:00-10:20: Opening Ceremony with a welcome speech from Katy Fox, BCC Executive
-Director for HR and Organisational Development
+10:00-10:20: Opening ceremony and welcome
 
 10:20-10:50: Pitches for unconference sessions: everyone has a pitch in them,
 and these pitches build the sessions for the day, and populate the session grid
@@ -79,7 +74,7 @@ and these pitches build the sessions for the day, and populate the session grid
 
 ## Social Media
 
-The hashtag is #ukgc26 (which is short for UKGovCamp 2026). Please use it in
+The hashtag is #ukgc27 (which is short for UKGovCamp 2027). Please use it in
 everything you share publicly. You can also tag the UKGovCamp social media
 accounts on [BlueSky](https://bsky.app/profile/ukgovcamp.bsky.social),
 [LinkedIn](https://www.linkedin.com/company/ukgovcamp) and
@@ -112,5 +107,5 @@ volunteer for location and access.
 ## Sunday and beyond
 
 Once you’ve recovered, please do dip into the session notes and share your blog
-posts via the #ukgc26 hashtag. Your thoughts will help make the public sector
+posts via the #ukgc27 hashtag. Your thoughts will help make the public sector
 better.
