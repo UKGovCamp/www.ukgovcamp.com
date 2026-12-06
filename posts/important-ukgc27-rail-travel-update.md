@@ -14,9 +14,13 @@ Some train journeys to and from Manchester will be affected by engineering works
 
 All lines between Rugby and Stafford via Nuneaton will be closed on Saturday and Sunday from 09:30.   
   
+**Updated 6 December 2026:** Avanti West Coast has changed the departure times of these trains. The arrival times are the same.
+
 Working services from London on Saturday include:
-- Euston 05:58 > 09:05 Manchester Piccadilly 
-- Euston 06:57 > 10:05 Manchester Piccadilly
+- Euston 06:00 > 09:05 Manchester Piccadilly
+- Euston 07:06 > 10:05 Manchester Piccadilly
+
+Check the [Avanti West Coast timetable for Saturday 16 January 2027 (PDF)](https://www.avantiwestcoast.co.uk/-/media/avanti-pdfs/avanti-timetables/2027/january/sat-16-jan-2027.pdf) before you travel.
 
 Other services between London and Manchester may:
 - divert,  
