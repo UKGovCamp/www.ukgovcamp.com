@@ -42,6 +42,12 @@ will be provided at the venue, which is open until 18:00.
 
 Please read our [Code of Conduct](/code-of-conduct).
 
+## Floor map
+
+We are using the upper level of Manchester Central.
+
+![Floor map of the upper level of Manchester Central. It shows rooms Exchange 1 to 7 in one wing, and Exchange 8 to 11 in another wing. The second wing has toilets, accessible toilets, a lift and stairs.](../images/ukgc27-upper-level-map.png "Floor map of the upper level of Manchester Central")
+
 ## Agenda
 
 08:30: Venue open for volunteers
