@@ -46,7 +46,7 @@ Please read our [Code of Conduct](/code-of-conduct).
 
 We are using the upper level of Manchester Central.
 
-![Floor map of the upper level of Manchester Central. It shows rooms Exchange 1 to 7 in one wing. The other wing has the Main room, Exchange 11, toilets, accessible toilets, a lift and stairs.](../images/ukgc27-upper-level-map.png "Floor map of the upper level of Manchester Central")
+![Floor map of the upper level of Manchester Central. It shows rooms Exchange 1 to 7 in one wing, with stairs and a lift next to Exchange 1. The other wing has the Main room, the organisers' office in the corner of the Main room, Exchange 11, toilets, accessible toilets, a lift and stairs.](../images/ukgc27-upper-level-map.png "Floor map of the upper level of Manchester Central")
 
 ## Agenda
 
