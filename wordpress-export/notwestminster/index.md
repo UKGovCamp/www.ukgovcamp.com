@@ -7,7 +7,6 @@ categories:
 tags: 
   - "notwestminster"
   - "supported-events"
-coverImage: "notwestminster.jpg"
 author: "webmaster"
 ---
 

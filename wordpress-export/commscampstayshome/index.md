@@ -6,7 +6,6 @@ categories:
 tags: 
   - "commscamp"
   - "ukgovcamp-grants"
-coverImage: "cropped-comms-wordpress-header-1260-x-240-e1597071703489.jpg"
 author: "webmaster"
 ---
 

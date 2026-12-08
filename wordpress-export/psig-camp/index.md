@@ -3,7 +3,6 @@ title: "Public Sector Improvement Group (PSIG) Camp"
 date: 2019-02-11
 categories:
   - "support-events"
-coverImage: "PSIG-Camp.jpg"
 author: "jacattell"
 ---
 

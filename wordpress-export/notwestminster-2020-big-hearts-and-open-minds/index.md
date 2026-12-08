@@ -7,7 +7,6 @@ tags:
   - "big-hearts-and-open-minds"
   - "notwestminster"
   - "ukgovcamp-grants"
-coverImage: "notwestminster-2020-title-heart.jpg"
 author: "webmaster"
 ---
 

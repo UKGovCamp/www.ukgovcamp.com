@@ -6,7 +6,6 @@ categories:
 tags:
   - "supported-events"
   - "ukgovcamp-grants"
-coverImage: "661x464-ukgovcamp-logo.png"
 author: "jacattell"
 ---
 

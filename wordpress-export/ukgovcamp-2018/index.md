@@ -3,7 +3,6 @@ title: "UKGovcamp 2018 is only days away - What you need to know"
 date: 2018-01-16
 categories: 
   - "ukgovcamp"
-coverImage: "2018-Sponsor-Presentation-1.jpg"
 author: "webmaster"
 ---
 
@@ -79,8 +78,6 @@ pre-[#ukgc18](https://twitter.com/hashtag/ukgc18?ref_src=twsrc%5Egoogle%7Ctwcamp
 
 I’m sure there will be folk there till late, so do please pop in and perhaps start some of those [#ukgc18](https://twitter.com/hashtag/ukgc18?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Ehashtag) conversations early! We’ll be in the  the pub and looking forward to meeting you. Pre-[#ukgc18](https://twitter.com/hashtag/ukgc18?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Ehashtag) Drinks & nibble sponsored by the lovely folks from [@BeDifrent](https://twitter.com/bedifrent)
 
-[![](images/DifrentGroup.jpg)](https://www.ukgovcamp.com/wp-content/uploads/2018/01/DifrentGroup.jpg)
-
 Keep an eye out for the UKGovcamp team [@baskers,](https://www.twitter.com/baskers) [@jacattell](https://www.twitter.com/jacattell),  [@veewilliams\_](https://www.twitter.com/veewilliams_),  [@ayymanduh](https://www.twitter.com/ayymanduh),  [@DavidBuckster](https://www.twitter.com/davidbuckster),  [@cholten99](https://www.twitter.com/cholten99), [@CrabLabuk,](https://www.twitter.com/crablabuk) [@JanetHughes](https://www.twitter.com/janethughes),  [@musdotmo](https://www.twitter.com/musdotmo) in the pub and come join us to kick off [#ukgc18](https://twitter.com/hashtag/ukgc18?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Ehashtag) early :)
 
  
@@ -134,7 +131,7 @@ There’s also the [#ukgc18 Twitter List](https://twitter.com/UKGovCamp/lists/uk
 
 ### **Saturday – In the Evening**
 
-- Pub - [The Old Star (a couple of minutes walk from the Mo![](images/dxw-logo.png)J)](https://www.google.co.uk/maps/place/Old+Star/@51.4999304,-0.135975,17z/data=!3m1!4b1!4m5!3m4!1s0x487604dbeddda95b:0xdfdc4e49133adb59!8m2!3d51.4999271!4d-0.1337863): 5pm to continue on the conversation of [#ukgc18](https://twitter.com/hashtag/ukgc18?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Ehashtag) with drinks and food provided until the bar tab runs dry.
+- Pub - [The Old Star (a couple of minutes walk from the MoJ)](https://www.google.co.uk/maps/place/Old+Star/@51.4999304,-0.135975,17z/data=!3m1!4b1!4m5!3m4!1s0x487604dbeddda95b:0xdfdc4e49133adb59!8m2!3d51.4999271!4d-0.1337863): 5pm to continue on the conversation of [#ukgc18](https://twitter.com/hashtag/ukgc18?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Ehashtag) with drinks and food provided until the bar tab runs dry.
 - We will be taking over the upstairs of the pub, and some of the downstairs area to save the stairs for those folks  like myself who have mobility issues.
 - Many thanks to [@dxw](https://twitter.com/dxw) for sponsoring the post-[#ukgc18](https://twitter.com/hashtag/ukgc18?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Ehashtag) drinks & nibbles! But once the that bar tab runs dry then you'll have to buy your own :)
 

@@ -7,7 +7,6 @@ tags:
   - "blackpool"
   - "govjam"
   - "ukgovcamp"
-coverImage: "Blackpool-Gov-Jam.jpg"
 author: "webmaster"
 ---
 

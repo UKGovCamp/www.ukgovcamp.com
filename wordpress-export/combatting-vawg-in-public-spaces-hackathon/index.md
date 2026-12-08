@@ -7,7 +7,6 @@ tags:
   - "london"
   - "supported-events"
   - "ukgovcamp-grants"
-coverImage: "Tackling-Violence-against-Women-and-Girls-in-Public-Spaces-Hackathon.png"
 author: "jacattell"
 ---
 

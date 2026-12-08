@@ -3,7 +3,6 @@ title: "UK Health Camp 2019"
 date: 2019-03-04
 categories:
   - "support-events"
-coverImage: "ukhealthcamp.png"
 author: "jacattell"
 ---
 

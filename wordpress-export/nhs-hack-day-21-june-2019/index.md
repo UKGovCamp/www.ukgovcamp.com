@@ -3,7 +3,6 @@ title: "NHS Hack Day #21 (June 2019)"
 date: 2019-03-04
 categories:
   - "support-events"
-coverImage: "nhs-hack-day.jpg"
 author: "jacattell"
 ---
 

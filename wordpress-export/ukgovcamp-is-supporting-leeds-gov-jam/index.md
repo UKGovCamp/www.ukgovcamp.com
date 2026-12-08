@@ -3,7 +3,6 @@ title: "UKGovCamp is supporting Leeds Gov Jam"
 date: 2019-07-01
 categories:
   - "support-events"
-coverImage: "gov-jam-3.png"
 author: "jacattell"
 ---
 

@@ -6,7 +6,6 @@ categories:
 tags:
   - "supported-events"
   - "ukgovcamp-grants"
-coverImage: "product-for-the-people-1.png"
 author: "jacattell"
 ---
 

@@ -9,7 +9,6 @@ tags:
   - "swag"
   - "ukgovcamp"
   - "unconference"
-coverImage: "unnamed.jpg"
 author: "webmaster"
 ---
 

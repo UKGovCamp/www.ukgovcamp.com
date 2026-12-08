@@ -3,7 +3,6 @@ title: "UKHealthCamp20"
 date: 2020-02-05
 categories: 
   - "support-events"
-coverImage: "Unknown.png"
 author: "webmaster"
 ---
 

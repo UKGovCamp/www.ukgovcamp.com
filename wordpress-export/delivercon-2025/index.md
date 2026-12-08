@@ -6,7 +6,6 @@ categories:
 tags:
   - "supported-events"
   - "ukgovcamp-grants"
-coverImage: "DeliverCon.png"
 author: "jacattell"
 ---
 

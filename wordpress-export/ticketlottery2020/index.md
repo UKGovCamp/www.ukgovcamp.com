@@ -12,7 +12,6 @@ tags:
   - "swaptable"
   - "ticket-lottery"
   - "ukgovcamp"
-coverImage: "47384112181_fb20fb24e9_k.jpg"
 author: "webmaster"
 ---
 

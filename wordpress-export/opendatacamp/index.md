@@ -7,7 +7,6 @@ tags:
   - "london"
   - "open-data"
   - "open-data-camp"
-coverImage: "00_-_2017-10-21_16_Open_Data_Camp_-_Charabang_-_ODCamp1.jpg"
 author: "webmaster"
 ---
 

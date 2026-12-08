@@ -3,7 +3,6 @@ title: "GovCamp Cymru 2019"
 date: 2019-04-11
 categories:
   - "support-events"
-coverImage: "gocampcymru-1.png"
 author: "jacattell"
 ---
 
