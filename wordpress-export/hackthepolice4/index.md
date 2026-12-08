@@ -7,7 +7,6 @@ tags:
   - "hack-the-police"
   - "supported-events"
   - "ukgovcamp-grants"
-coverImage: "https-cdn.evbuc_.com-images-66467591-296003868715-1-original.20190724-221420.jpeg"
 author: "webmaster"
 ---
 

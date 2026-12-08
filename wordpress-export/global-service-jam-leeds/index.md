@@ -3,7 +3,6 @@ title: "Global Service Jam (Leeds)"
 date: 2019-02-11
 categories:
   - "support-events"
-coverImage: "Leeds-Service-Jam.png"
 author: "jacattell"
 ---
 

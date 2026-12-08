@@ -3,7 +3,6 @@ title: "UKGovcamp 2020 logistics – What you need to know"
 date: 2020-01-13
 categories: 
   - "ukgovcamp"
-coverImage: "Screen-Shot-2020-01-13-at-10.53.33.png"
 author: "webmaster"
 ---
 

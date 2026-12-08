@@ -3,7 +3,6 @@ title: "Royal Hackaway"
 date: 2019-01-07
 categories:
   - "support-events"
-coverImage: "Royal-hackaway.png"
 author: "jacattell"
 ---
 

@@ -6,7 +6,6 @@ categories:
 tags: 
   - "ukgc19"
   - "unconference"
-coverImage: "2019-Sponsor-Presentation.jpg"
 author: "webmaster"
 ---
 
@@ -67,8 +66,6 @@ For providing the sponsorship that is funding our very first creche this year!
  
 
 Finally many thanks to:
-
-![](images/1_Pt9XjzqzPakIwNhSV-VSbw-e1547551381224.png)
 
 for providing an online platform for our session grid.
 
@@ -167,8 +164,6 @@ There’s also the [Twitter List](https://twitter.com/UKGovCamp/lists/ukgovcamp-
 - We shall head there for 5pm to continue on the conversation of [#ukgc19](https://twitter.com/hashtag/ukgc19?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Ehashtag) with drinks and food provided until the bar tab runs dry thanks to dxw ditgial
 
  
-
-[![](images/dxw-digital-logo-small.png)](https://www.ukgovcamp.com/wp-content/uploads/2019/01/dxw-digital-logo-small.png)
 
 - We will be taking over the upstairs of the pub, and some of the downstairs area to save the stairs for those folks like myself who have mobility issues.
 - Many thanks to [@dxw](https://twitter.com/dxw) for sponsoring the post-[#ukgc19](https://twitter.com/hashtag/ukgc19?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Ehashtag) drinks & nibbles! But once the that bar tab runs dry then you’ll have to buy your own ?

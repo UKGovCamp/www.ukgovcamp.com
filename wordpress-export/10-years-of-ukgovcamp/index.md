@@ -92,8 +92,6 @@ In early 2014 a UKIP councillor blamed the winter floods on gay marriage.
 
 “In Govcamp I repeatedly find a generous, hilarious and brilliant community of friends and strangers who share a passion for making public services work better for people. It's a safe place to share problems, test out ideas, learn new things and feel the tremendous warm boost of knowing you're not on your own” - [Janet Hughes](https://twitter.com/janethughes)
 
-[![2014 to 2016 logo](images/2014to16-logo.png)](https://www.ukgovcamp.com/wp-content/uploads/2017/01/2014to16-logo.png)
-
 - [#ukgc15](https://twitter.com/search?q=%23ukgc15%20since%3A2015-01-23%20until%3A2015-01-25&src=typd), 24 January 2015 @ Microsoft, London
 - 230 people signed up and 39 sessions were run
 - Priorities for the 1st 100 days of the Parliamentary Digital Service gets discussed
@@ -101,8 +99,6 @@ In early 2014 a UKIP councillor blamed the winter floods on gay marriage.
 In March 2015, John Stewart leaves The Daily Show after 16 years.
 
 “A session at #ukgc15 was discussing the possibilities and pitfalls of distributed ledgers (blockchain) when Graeme Jones stunned the room by announcing that his team (in the Isle of Mann government) were already starting to use one as a companies register.  This was more than a year before the chief government scientist suggested that departments might want to look at use cases” - [Paul McTurk](https://twitter.com/@PaulSMcTurk)
-
-[![2014 to 2016 logo](images/2014to16-logo.png)](https://www.ukgovcamp.com/wp-content/uploads/2017/01/2014to16-logo.png)
 
 - [#ukgc16](https://twitter.com/search?q=%23ukgc16%20since%3A2016-01-22%20until%3A2016-01-24&src=typd), 23 January 2016 @ The National Audit Office, London
 - 236 people signed up and 39 sessions were run

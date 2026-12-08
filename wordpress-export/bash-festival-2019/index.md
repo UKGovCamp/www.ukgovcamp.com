@@ -3,7 +3,6 @@ title: "BASH Festival 2019"
 date: 2019-02-11
 categories:
   - "support-events"
-coverImage: "Bash-Festival-logo.png"
 author: "jacattell"
 ---
 

@@ -6,7 +6,6 @@ categories:
 tags:
   - "supported-events"
   - "ukgovcamp-grants"
-coverImage: "connected-with-data-unconference.png"
 author: "jacattell"
 ---
 

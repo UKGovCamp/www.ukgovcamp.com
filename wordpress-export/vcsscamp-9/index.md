@@ -8,7 +8,6 @@ tags:
   - "supported-events"
   - "ukgovcamp"
   - "vcsscamp-9"
-coverImage: "https-cdn.evbuc_.com-images-110771205-472839438997-1-original.20200908-092635.jpeg"
 author: "webmaster"
 ---
 

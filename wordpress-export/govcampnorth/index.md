@@ -7,7 +7,6 @@ tags:
   - "govcampnorth"
   - "grants"
   - "supported-events"
-coverImage: "1iri-0uVVefKsQZ-odaynwg@2x.jpeg"
 author: "webmaster"
 ---
 

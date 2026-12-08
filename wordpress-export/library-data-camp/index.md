@@ -3,7 +3,6 @@ title: "Library Data Camp: 'Put your library on the map'"
 date: 2019-02-11
 categories:
   - "support-events"
-coverImage: "Library-Data-Camp.png"
 author: "jacattell"
 ---
 

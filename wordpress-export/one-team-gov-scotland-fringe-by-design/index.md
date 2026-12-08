@@ -3,7 +3,6 @@ title: "One Team Gov Scotland - Fringe By Design"
 date: 2019-05-31
 categories: 
   - "support-events"
-coverImage: "Screen-Shot-2017-10-18-at-14.07.02.png"
 author: "webmaster"
 ---
 

@@ -7,7 +7,6 @@ tags:
   - "ukgcx"
   - "gender-diversity"
   - "ukgovcamp2017"
-coverImage: "gender_div_lrg-e1479650286840.png"
 author: "webmaster"
 ---
 

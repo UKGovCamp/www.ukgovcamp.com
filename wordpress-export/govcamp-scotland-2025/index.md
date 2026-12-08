@@ -6,7 +6,6 @@ categories:
 tags:
   - "supported-events"
   - "ukgovcamp-grants"
-coverImage: "AI-generated-Govcamp-Scotland-logo-1.jpeg"
 author: "jacattell"
 ---
 
