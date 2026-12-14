@@ -276,6 +276,7 @@ h3 {
 
 #footerNav .footer-social img {
   display: block;
+  transform: scale(0.25);
 }
 
 #footerNav .footer-social-linkedin {
