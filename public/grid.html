@@ -107,6 +107,20 @@ if(typeof ResizeObserver!=='undefined'){
  });
  resize.observe($('toolbar'));
  resize.observe($('panel'));
+ // Keep a focused notes link visible when a viewport change reflows the grid.
+ let resizeTimer;
+ window.addEventListener('resize',()=>{
+  clearTimeout(resizeTimer);
+  resizeTimer=setTimeout(()=>{
+   const link=document.activeElement;
+   if(!link?.matches('#sessions a:focus-visible'))return;
+   const rect=link.getBoundingClientRect();
+   const top=link.closest('section').querySelector('.time').getBoundingClientRect().bottom;
+   if(rect.top<top+6||rect.bottom>window.innerHeight-6){
+    link.scrollIntoView({block:'center',behavior:'instant'});
+   }
+  },150);
+ });
  headingObserver=new ResizeObserver(()=>{
   const heights=Array.from(document.querySelectorAll('#sessions .time'),el=>el.offsetHeight);
   root.style.setProperty('--slot-height',Math.max(0,...heights)+'px');
