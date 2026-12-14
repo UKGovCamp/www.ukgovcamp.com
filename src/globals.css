@@ -252,31 +252,24 @@ h3 {
 }
 
 #footerNav .footer-social {
-  margin-left: -5px;
-  display: inline-flex;
-  vertical-align: middle;
+  display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  width: auto;
-}
-
-@media (min-width: 1080px) {
-  #footerNav .footer-social {
-    margin-left: 21px;
-  }
+  justify-content: flex-start;
+  gap: 4px;
+  margin-inline: 0;
+  padding: 0;
 }
 
 #footerNav .footer-social a {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  min-width: 40px;
   min-height: 40px;
 }
 
 #footerNav .footer-social img {
   display: block;
-  transform: scale(0.25);
+  width: 24px;
+  height: 24px;
 }
 
 #footerNav .footer-social-linkedin {
