@@ -12,6 +12,8 @@ title: What should I expect from the day?
 
 **Time**: 10:00 - 16:30
 
+<div class="accent"><a href="https://www.ukgovcamp.com/grid" style="display: block; font-size: 1.5rem; font-weight: bold; text-align: center;">View the session grid</a></div>
+
 A day of discussions (not presentations). So come with ideas to discuss,
 questions to answer and interactive workshops you’d like to run (not slide
 decks).
