@@ -3,6 +3,7 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import Sponsor from "../components/Sponsor.astro";
 
 import ImageAgile from "../images/sponsors/agile.png";
+import ImageBurendo from "../images/sponsors/burendo.svg";
 import ImageDelib from "../images/sponsors/delib.png";
 import ImageDeloitteDigital from "../images/sponsors/deloittedigital.png";
 import ImageDxw from "../images/sponsors/dxw.png";
@@ -44,6 +45,11 @@ import ImageZoonou from "../images/sponsors/zoonou.svg";
 
     <h2>Diamond Sponsors</h2>
     <div class="sponsors">
+        <Sponsor
+            image={ImageBurendo}
+            name="Burendo"
+            link="https://burendo.com/"
+        />
         <Sponsor
             image={ImageDeloitteDigital}
             name="Deloitte Digital"
