@@ -34,27 +34,27 @@ if we want to provide a grant fund in 2026. Read more on our
 - an additional ticket (2 in total),
 - your pop-up banner in our sponsor’s marketplace.
 
-### Platinum £1500
+### <s>Platinum £1500</s>
 
-- everything in gold,
-- a stand in the sponsor marketplace:
-  - trestle table (1.8m x 0.7m),
-  - electrical power (4 ports).
+- <s>everything in gold,</s>
+- <s>a stand in the sponsor marketplace:</s>
+  - <s>trestle table (1.8m x 0.7m),</s>
+  - <s>electrical power (4 ports).</s>
 
-### Diamond £2000
+### <s>Diamond £2000</s>
 
-- everything in platinum,
-- 30 seconds on stage during the introduction,
-- named sponsor of either:
-  - attendee bursary,
-  - reception the night before,
-  - reception after the main event,
-  - our tech stack and carbon offsetting,
-  - something else you're welcome to suggest.
+- <s>everything in platinum,</s>
+- <s>30 seconds on stage during the introduction,</s>
+- <s>named sponsor of either:</s>
+  - <s>attendee bursary,</s>
+  - <s>reception the night before,</s>
+  - <s>reception after the main event,</s>
+  - <s>our tech stack and carbon offsetting,</s>
+  - <s>something else you're welcome to suggest.</s>
 
-### Additional tickets
+### <s>Additional tickets</s>
 
-£150 per person. Each sponsor can have a maximum of 4 tickets in total.
+<s>£150 per person. Each sponsor can have a maximum of 4 tickets in total.</s>
 
 ## Contact us
 
