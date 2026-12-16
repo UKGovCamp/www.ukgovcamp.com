@@ -10,7 +10,7 @@ title: What should I expect from the day?
 
 **Date:** Saturday 16 January 2027
 
-**Time**: 10:00 - 16:30
+**Time**: 09:00 - 17:00
 
 <div class="accent"><a href="https://www.ukgovcamp.com/grid" style="display: block; font-size: 1.5rem; font-weight: bold; text-align: center;">View the session grid</a></div>
 
@@ -21,7 +21,7 @@ decks).
 The event is an [Unconference](https://en.wikipedia.org/wiki/Unconference).
 After an initial welcome, attendees are invited to come forward with a ‘pitch’
 about a topic they want to discuss. A brief show of hands is taken to consider
-space and room sizes, and the topic is added to a session grid, which is built
+space and room sizes, and the topic is added to a [session grid](https://ukgovcamp.com/grid), which is built
 in real time. In this way, attendees set the agenda for the day and can choose
 how to spend their time most valuably. There is often a focus on digital and
 data topics, but pitches are always wide ranging and engaging.
@@ -52,15 +52,14 @@ We are using the upper level of Manchester Central.
 
 ## Agenda
 
-08:30: Venue open for volunteers
+08:30: Venue open for volunteers and sponsors
 
-09:00: Registration open to attendees with drinks and pastries provided by the
-venue
+09:00: Registration open to attendees
 
-10:00-10:20: Opening ceremony and welcome
+10:00-10:10: Opening ceremony and welcome
 
-10:20-10:50: Pitches for unconference sessions: everyone has a pitch in them,
-and these pitches build the sessions for the day, and populate the session grid
+10:10-10:50: Pitches for unconference sessions: everyone has a pitch in them,
+and these pitches build the sessions for the day, and populate the [session grid](https://ukgovcamp.com/grid)
 
 11:00-11:45: First unconference session
 
@@ -74,11 +73,9 @@ and these pitches build the sessions for the day, and populate the session grid
 
 15:45-16:30: Fifth unconference session
 
-16:30: Closing ceremony and thoughts on the day
+16:45: Closing ceremony and thoughts on the day
 
-16:45-18:00: Social time with soft drinks provided by the venue
-
-18:00: Close
+17:00 Close and move to social venue
 
 ## Social Media
 
@@ -100,16 +97,11 @@ day or afterwards.
 ## Photographs and videos
 
 There will be a photographer at the event and we encourage you to take
-photographs and videos to share publicly, except of anyone who’s wearing a
-yellow lanyard. They have requested not to have their likeness shared.
+photographs and videos to share publicly, except of anyone who asks you not to.
 
-## Prayer room
+## Quiet space
 
-A prayer room is available. Please ask a volunteer for location and access.
-
-## Quiet room
-
-A quiet room is available; please do not speak or take calls in this room. Ask a
+A quiet space is available; please do not speak or take calls in this area. Ask a
 volunteer for location and access.
 
 ## Sunday and beyond
