@@ -1,6 +1,6 @@
 ---
 layout: "@/layouts/BaseLayout.astro"
-title: What should I expect from the day?
+title: What to expect from the day
 ---
 
 <h2 class="page-title" id="what-should-i-expect-from-the-day">What should I expect from the day?</h2>
