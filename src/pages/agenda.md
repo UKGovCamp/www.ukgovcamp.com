@@ -29,11 +29,7 @@ data topics, but pitches are always wide ranging and engaging.
 We strongly encourage movement between sessions, even when they’re running. We
 call this the law of mobility and it helps spread ideas between sessions.
 
-If you’d like to read more, we recommend:
-
-- [What to expect at UKGovCamp](https://blog.weareconvivio.com/what-to-expect-at-ukgovcamp-ecc37191dc81)
-  by [Steve Parks](https://bsky.app/profile/steveparks.bsky.social),
-- [Sharing what I learnt at UKGovCamp](https://dwpdigital.blog.gov.uk/2018/02/19/sharing-what-i-learnt-at-ukgovcamp/)
+If you’d like to read more, we recommend [Sharing what I learnt at UKGovCamp](https://dwpdigital.blog.gov.uk/2018/02/19/sharing-what-i-learnt-at-ukgovcamp/)
   by [Debbie Blanchard](https://bsky.app/profile/debblanch44.bsky.social).
 
 Sessions last around 45 minutes, with time for swapping and changing rooms in
