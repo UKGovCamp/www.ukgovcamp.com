@@ -3,7 +3,7 @@ layout: "@/layouts/BaseLayout.astro"
 title: What to expect on the day
 ---
 
-<h2 class="page-title" id="what-should-i-expect-from-the-day">What to expect on the day?</h2>
+<h2 class="page-title" id="what-should-i-expect-from-the-day">What to expect on the day</h2>
 
 **Location:**
 [Exchange Foyer, Manchester Central Convention Complex, Windmill Street, Manchester M2 3GX](https://maps.app.goo.gl/o9gxV8zzzMB3uw8d9)
