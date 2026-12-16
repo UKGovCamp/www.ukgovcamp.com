@@ -6,11 +6,11 @@ title: What to expect from the day
 <h2 class="page-title" id="what-should-i-expect-from-the-day">What should I expect from the day?</h2>
 
 **Location:**
-[Manchester Central Convention Complex, Windmill Street, Manchester M2 3GX](https://www.manchestercentral.co.uk/)
+[Exchange Foyer, Manchester Central Convention Complex, Windmill Street, Manchester M2 3GX](https://maps.app.goo.gl/o9gxV8zzzMB3uw8d9)
 
 **Date:** Saturday 16 January 2027
 
-**Time**: 09:00 - 17:00
+**Time**: 09:00 - 17:00 (exact timings below)
 
 <div class="accent"><a href="https://www.ukgovcamp.com/grid" style="display: block; font-size: 1.5rem; font-weight: bold; text-align: center;">View the session grid</a></div>
 
