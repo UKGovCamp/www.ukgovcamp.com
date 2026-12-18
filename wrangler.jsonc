@@ -1,7 +1,6 @@
 {
   "name": "www-ukgovcamp-com",
   "compatibility_date": "2025-06-21",
-
   "routes": [
     {
       "pattern": "new.ukgovcamp.com",
@@ -16,7 +15,14 @@
       "custom_domain": true
     }
   ],
-  "assets": { "directory": "./dist" },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/feedback",
+      "/feedback/*"
+    ]
+  },
   "env": {
     "test": {
       "name": "www-ukgovcamp-com-test",
@@ -25,7 +31,40 @@
           "pattern": "test.ukgovcamp.com",
           "custom_domain": true
         }
+      ],
+      "durable_objects": {
+        "bindings": [
+          {
+            "name": "FEEDBACK",
+            "class_name": "CampFeedback"
+          }
+        ]
+      },
+      "migrations": [
+        {
+          "tag": "feedback-v1",
+          "new_sqlite_classes": [
+            "CampFeedback"
+          ]
+        }
       ]
     }
-  }
+  },
+  "main": "feedback/worker.js",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "FEEDBACK",
+        "class_name": "CampFeedback"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "feedback-v1",
+      "new_sqlite_classes": [
+        "CampFeedback"
+      ]
+    }
+  ]
 }
