@@ -11,7 +11,8 @@
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.12",
-    "astro": "^5.16.0"
+    "astro": "^5.16.0",
+    "govuk-frontend": "6.6.0"
   },
   "devDependencies": {
     "pretty-quick": "^4.2.2",

@@ -1,0 +1,29 @@
+:root { --camp:#3d50a0; --ink:#192555; --fire:#db423a }
+body { margin:0; color:var(--ink); font-size:1.1875rem; overflow-wrap:anywhere }
+body, body * { font-family:Arial,Helvetica,sans-serif !important }
+.wrap { max-width:690px; margin:auto; padding:0 20px }
+header { border-bottom:6px solid var(--camp) }
+header a { display:inline-flex; align-items:center; gap:12px; padding:12px 0; font-size:1.65rem; font-weight:700; text-decoration:none; letter-spacing:-.04em }
+main.wrap { padding-block:clamp(24px,5vw,48px) }
+footer { padding:30px 0; background:#eff2fb; border-top:4px solid var(--camp) }
+a, a:visited, .govuk-details__summary { color:var(--camp); text-underline-offset:.15em }
+a:focus { background:#ffdd00; color:#000; outline:3px solid #ffdd00; box-shadow:0 5px #000 }
+.event { display:flex; align-items:center; gap:10px; margin:0 0 12px; color:var(--camp); font-weight:700 }
+.event::before { content:""; width:30px; height:5px; background:var(--fire) }
+.govuk-heading-xl { color:var(--ink); margin-bottom:20px; letter-spacing:-.035em }
+.govuk-inset-text, .govuk-details__text { border-color:var(--camp) }
+.govuk-button:not(:focus), .govuk-panel--confirmation { background:var(--camp) }
+.govuk-button:not(:focus) { box-shadow:0 3px var(--ink) }
+.govuk-button:not(:disabled):hover { background:var(--ink); color:white }
+.govuk-button:disabled { opacity:1; background:#e7eafa; color:var(--ink); box-shadow:none }
+form { margin-top:36px }
+.scores { display:flex; flex-wrap:wrap; gap:10px }
+.scores .govuk-radios__item { margin:0; padding:0; width:48px; min-width:0; position:relative }
+.scores .govuk-radios__input { position:absolute; inset:0; margin:0; width:100%; height:100%; cursor:pointer; opacity:0 }
+.scores .govuk-radios__label { box-sizing:border-box; display:grid; place-items:center; margin:0; padding:0; width:100%; height:48px; font-weight:bold; border:2px solid var(--camp); border-radius:50%; color:var(--camp) }
+.scores .govuk-radios__label::before, .scores .govuk-radios__label::after { display:none }
+.scores input:hover + label { background:#e7eafa }
+.scores input:checked + label { background:var(--camp); color:white; box-shadow:inset 0 0 0 3px white; text-decoration:underline }
+.scores input:focus + label { outline:4px solid #ffdd00; border-color:black }
+.govuk-select { max-width:100%; min-width:0 }
+@media(max-width:665px) { .scores { max-width:338px } }
