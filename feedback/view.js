@@ -27,7 +27,7 @@ export function page(title, body, status = 200) {
 <a href="/privacy-policy/">Privacy policy</a></div></footer>
 </body></html>`, {status, headers:{
     "Content-Type":"text/html; charset=utf-8", "Cache-Control":"no-store",
-    "X-Robots-Tag":"noindex", "Referrer-Policy":"no-referrer",
+    "X-Robots-Tag":"noindex", "Referrer-Policy":"same-origin",
     "Content-Security-Policy":"default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
   }});
 }
@@ -63,9 +63,9 @@ export function form(open, data = new URLSearchParams(), error = "", target = ""
     <div id="score-hint" class="govuk-hint">0 means not at all likely. 10 means extremely likely.</div>
     ${inline("recommendation-0")}
     <div class="govuk-radios scores">${Array.from({length:11}, (_, i) => `
-    <div class="govuk-radios__item">
-      <input class="govuk-radios__input" type="radio" required id="recommendation-${i}" name="recommendation" value="${i}" ${data.get("recommendation") === String(i) ? "checked" : ""}>
-      <label class="govuk-label govuk-radios__label" for="recommendation-${i}">${i}</label>
+    <div class="score-item">
+      <input class="score-input" type="radio" required id="recommendation-${i}" name="recommendation" value="${i}" ${data.get("recommendation") === String(i) ? "checked" : ""}>
+      <label class="govuk-label score-label" for="recommendation-${i}">${i}</label>
     </div>`).join("")}</div></fieldset></div>
     <details class="govuk-details" ${Object.keys(topics).some(k => data.get(k)) ? "open" : ""}>
     <summary class="govuk-details__summary"><span class="govuk-details__summary-text">Rate different parts of camp (optional)</span></summary>
