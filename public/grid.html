@@ -21,11 +21,9 @@ html{scroll-padding-top:calc(var(--panel-height,82px) + var(--slot-height,58px) 
  #sessions .time{padding:5px 10px;gap:6px}
  #sessions .time h2{font-size:1rem;gap:6px}
  #sessions .time h2 span{padding-left:6px}
- #sessions .time>span{font-size:.875rem}
  #panel #filters{max-height:min(44dvh,max(64px,calc(100dvh - var(--toolbar-height,72px) - 6rem)));padding-bottom:0}
 }
 @media screen and (max-height:440px) and (max-width:480px){
- #sessions .time>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
  .toolbar .edition img{width:30px}
  .toolbar .edition{font-size:.95rem;gap:4px}
  .controls .toolbar{gap:4px;padding:5px 0}
@@ -159,7 +157,6 @@ function render(){
  headingObserver?.observe(bar);
  icon(heading,'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2');heading.append(k);
  if(group[0][2]&&group[0][3])add(heading,'span','Session '+group[0][3]);
- add(bar,'span',group.length+(group.length===1?' session':' sessions'));
  for(const r of group){
  const row=add(section,'article','','row'),info=add(row,'div');add(info,'h3',r[6]);
  const who=r.slice(7,11).filter(Boolean).join(', ');
